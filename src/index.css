@@ -1,0 +1,260 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  list-style: none;
+}
+body{
+  background-color: blueviolet;
+}
+.container{
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+}
+.posts__list{
+  background: red;
+  margin: 70px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-radius: 5px;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.8rem 2rem;
+  background-color: #0d0d0d;
+  border-bottom: 1px solid #333;
+}
+
+.navbar-logo {
+  background-color: #00d4ff;
+  color: #000;
+  font-weight: 800;
+  padding: 0.3rem 0.8rem;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+.navbar-links {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav-link {
+  color: #aaa;
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: 600;
+  transition: color 0.2s;
+}
+
+.nav-link:hover {
+  color: #fff;
+}
+
+.nav-link.active {
+  color: #a855f7;
+}
+
+.all{
+  background: blue;
+  padding: 20px;
+  width: 400px;
+  margin: 20px;
+  border-radius: 20px;
+}
+.name{
+  font-family: Arial, Helvetica, sans-serif;
+  color: cyan;
+}
+.email{
+  font-family: Arial, Helvetica, sans-serif;
+  color: pink;
+}
+.body{
+  font-style: italic;
+  font-family: Arial, Helvetica, sans-serif;
+  color: aliceblue;
+  width: 380px;
+}
+.todos-page {
+  min-height: 100vh;
+  background-color: #001a00;
+  padding: 2rem;
+}
+
+.todos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1.2rem;
+}
+
+.todo-card {
+  background-color: #0a4d0a;
+  border: 2px solid #1e8f1e;
+  border-radius: 12px;
+  padding: 1.2rem;
+  color: #fff;
+  cursor: pointer;
+  transition: background-color 0.3s, border-color 0.3s, transform 0.2s;
+}
+
+.todo-card:hover {
+  background-color: #156615;
+  transform: translateY(-3px);
+}
+
+.todo-card.active {
+  background-color: #002800;
+  border-color: #4cff4c;
+  box-shadow: 0 0 16px #4cff4caa;
+}
+
+.todo-card.completed {
+  opacity: 0.75;
+}
+
+.todo-id {
+  font-size: 0.8rem;
+  color: #90ee90;
+  font-weight: 700;
+}
+
+.todo-title {
+  font-size: 0.88rem;
+  margin: 0.4rem 0;
+  line-height: 1.4;
+  text-transform: capitalize;
+}
+
+.todo-status {
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.todo-status.done {
+  color: #4cff4c;
+}
+
+.todo-status.pending {
+  color: #ffcc00;
+}
+
+.loading,
+.error {
+  color: #fff;
+  font-size: 1.2rem;
+  text-align: center;
+  padding: 2rem;
+}
+.users-page {
+  min-height: 100vh;
+  background-color: #1e0040;
+  padding: 2rem;
+}
+
+.users-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1.2rem;
+}
+
+.user-card {
+  background-color: #5b0ea6;
+  border: 2px solid #7c3aed;
+  border-radius: 12px;
+  padding: 1.2rem;
+  color: #fff;
+  cursor: pointer;
+  transition: background-color 0.3s, border-color 0.3s, transform 0.2s;
+}
+
+.user-card:hover {
+  background-color: #6d1bc2;
+  transform: translateY(-3px);
+}
+
+.user-card.active {
+  background-color: #3b0764;
+  border-color: #a855f7;
+  box-shadow: 0 0 16px #a855f7aa;
+}
+
+.user-name {
+  font-size: 1rem;
+  font-weight: 700;
+  margin: 0 0 0.5rem 0;
+}
+
+.user-city,
+.user-website,
+.user-phone {
+  font-size: 0.88rem;
+  margin: 0.2rem 0;
+  color: #ddd;
+}
+
+.loading,
+.error {
+  color: #fff;
+  font-size: 1.2rem;
+  text-align: center;
+  padding: 2rem;
+}
+.posts-page {
+  min-height: 100vh;
+  background-color: #001a33;
+  padding: 2rem;
+}
+
+.posts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1.2rem;
+}
+
+.post-card {
+  background-color: #0a3d6b;
+  border: 2px solid #1e6eb5;
+  border-radius: 12px;
+  padding: 1.2rem;
+  color: #fff;
+  cursor: pointer;
+  transition: background-color 0.3s, border-color 0.3s, transform 0.2s;
+}
+
+.post-card:hover {
+  background-color: #1050a0;
+  transform: translateY(-3px);
+}
+
+.post-card.active {
+  background-color: #002855;
+  border-color: #60aeff;
+  box-shadow: 0 0 16px #60aeffaa;
+}
+
+.post-title {
+  font-size: 0.95rem;
+  font-weight: 700;
+  margin: 0 0 0.6rem 0;
+  text-transform: capitalize;
+}
+
+.post-body {
+  font-size: 0.85rem;
+  color: #cce0ff;
+  margin: 0;
+  line-height: 1.5;
+}
+
+.loading,
+.error {
+  color: #fff;
+  font-size: 1.2rem;
+  text-align: center;
+  padding: 2rem;
+}
